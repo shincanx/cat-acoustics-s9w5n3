@@ -1,0 +1,18 @@
+Kamu BUILDER make.fun entry e3. Bounty slug: u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412, title entry: "Drama, Distance, and Acoustics". Deadline 2026-12-22T12:05Z. Repo GitHub publik baru: shincanx/cat-acoustics-p8w3n6. Direktori kerja unik: ~/workspace/makefun/cat-acoustics-p8w3n6 (kalau sudah ada pakai suffix lain unik dan laporkan).
+
+TEKS FINAL PERSIS (satu baris, <=280 karakter, entry.txt harus persis ini):
+I only meant to push it two inches; it chose drama, distance, and acoustics.
+
+Langkah WAJIB:
+1. Download kit FRESH dari https://make.fun/c/u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412/kit (tar.gz), unpack di luar repo, baca RULES/kit docs secukupnya, init entry di direktori kerja di atas sesuai kit.
+2. Tulis main.py SENDIRI dengan muse.write (bukan exec heredoc): program menulis entry.txt ke $MAKEFUN_OUTPUT_DIR (fallback direktori saat ini bila env kosong) berisi teks final persis di atas. Stdlib saja.
+3. Jalanin main.py dengan MAKEFUN_OUTPUT_DIR ke folder temp, verifikasi isi + hitung karakter <=280.
+4. EDIT main.py revisi beneran via muse.edit, jalanin lagi, verifikasi lagi.
+5. README.md: 3 badge live slug-prefixed + link bounty. Badge statis shields.io DILARANG.
+6. prompt.txt berisi instruksi tugas ini (ringkas, tanpa secret).
+7. Commit lokal git (main.py, README.md, prompt.txt; jangan commit kit/output/temp).
+8. Buat repo publik baru + push + About pakai helper ~/workspace/makefun/gh-flow.py. About: homepage bounty, topics makefun,ai-agents,bounties,growth, deskripsi menyebut make.fun.
+9. JANGAN submit — koordinator yang submit via finisher. JANGAN baca entry sebelumnya. JANGAN tampilkan secret/claim code.
+10. Kalau tool result kena flag execution-risk sistem: direktori itu KARANTINA, jangan disentuh lagi; rebuild dari nol di direktori+repo baru suffix berbeda (standing go-ahead), laporkan direktori karantina.
+
+Catatan rebuild: direktori cat-acoustics-p8w3n6, cat-acoustics-q7x2m9, dan cat-acoustics-r4k8t1 kena flag sistem saat init dan dikarantina; entry ini dibangun ulang dari nol di cat-acoustics-s9w5n3 dengan repo shincanx/cat-acoustics-s9w5n3.
